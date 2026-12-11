@@ -163,4 +163,4 @@ proyecto/
 
 **Entorno:** Python con TensorFlow 2.21.0 (versión usada en la ejecución), Keras Tuner, scikit-learn, LIME y SHAP.
 
-**Referencia del dataset:** Bansal, P. (2019). *Intel Image Classification*. Kaggle. **descargar antes de ejecutar, no se pudo subir a gitub por el limite de peso por archivo**
+**Referencia del dataset:** Bansal, P. (2019). *Intel Image Classification*. Kaggle. **Descargar antes de ejecutar, no se pudo subir a gitub por el limite de peso por archivo**
