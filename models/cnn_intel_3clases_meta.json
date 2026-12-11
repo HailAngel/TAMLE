@@ -1,0 +1,25 @@
+{
+  "modelo": "CNN 3 bloques Conv+BN+MaxPool, GAP, Dense, Dropout",
+  "archivo_modelo": "cnn_intel_3clases.keras",
+  "clases": {
+    "0": "ciudad",
+    "1": "mar",
+    "2": "naturaleza"
+  },
+  "tamano_entrada": [
+    150,
+    150,
+    3
+  ],
+  "preprocesamiento": "RGB, redimensionado a 150x150 (interpolación 'nearest'), píxeles divididos por 255",
+  "umbral_confianza": 0.8,
+  "semilla": 42,
+  "parametros": 130499,
+  "metricas_test": {
+    "accuracy": 0.9477,
+    "f1_macro": 0.9374,
+    "n_imagenes": 3000
+  },
+  "tensorflow": "2.21.0",
+  "fecha_guardado": "2026-12-10T06:34:43"
+}
